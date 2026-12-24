@@ -2,7 +2,7 @@
 
 2. https://github.com/darktable-org/darktable
 
-3.https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+3. https://github.com/gamedev-skills/awesome-gamedev-agent-skills
 
 4. https://github.com/sherlock-project/sherlock
 
